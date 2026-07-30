@@ -1,0 +1,20 @@
+﻿<Window x:Class="DateinamenBereiniger.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DateinamenBereiniger"
+        mc:Ignorable="d"
+        Title="Konvertierer" Height="158" Width="820">
+    <Grid Background="#FF521945" Margin="0,0,0,-6" AllowDrop="True"  Drop="Eingabe_Drop" DragOver="Eingabe_DragOver" >
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="769*"/>
+            <ColumnDefinition Width="31*"/>
+        </Grid.ColumnDefinitions>
+        <Button x:Name="btn_Bereinigen" Content="Convert" HorizontalAlignment="Left" Height="30" Margin="663,10,0,0" VerticalAlignment="Top" Width="125" Background="#FFBEA57D" Click="btn_Berinigen_Click" Cursor="Hand"/>
+        <TextBox x:Name="tb_Eingabe" Drop="Eingabe_Drop" DragOver="Eingabe_DragOver" HorizontalAlignment="Left" Height="30" Margin="32,10,0,0" TextWrapping="Wrap" Text="Dateinamen einfügen..." VerticalAlignment="Top" Width="600" FontSize="16"/>
+        <TextBox x:Name="tb_Ausgabe" HorizontalAlignment="Left" Height="30" Margin="32,52,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="600" FontSize="16" IsEnabled="False" Focusable="False" IsTabStop="False"/>
+        <Button x:Name="btn_Rename" Content="Rename" HorizontalAlignment="Left" Height="30" Margin="663,52,0,0" VerticalAlignment="Top" Width="125" Cursor="Hand" Background="#FFBEA57D" Click="btn_Rename_Click" IsEnabled="False"/>
+
+    </Grid>
+</Window>
